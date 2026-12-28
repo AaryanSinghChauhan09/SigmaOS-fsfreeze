@@ -35,7 +35,7 @@ fn extra_operands_fail() {
     assert_eq!(out.status.code(), Some(1));
     let err = String::from_utf8_lossy(&out.stderr);
     assert!(err.contains("unexpected number of arguments"));
-    assert!(err.contains("Try 'fsfreeze --help'"));
+    assert!(err.contains("--help' for more information"));
 }
 
 #[test]
