@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-fsfreeze"
+version = "0.1.0"
+description = "Suspend access to a filesystem via FIFREEZE/FITHAW ioctls (util-linux fsfreeze port)"
+kind = "cli-tool"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-fsfreeze"
+
+[contract]
+provides = ["fsfreeze"]
+depends_on = []
+
+[maturity]
+status = "implemented"
