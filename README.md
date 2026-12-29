@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-fsfreeze
+# SigmaOS-fsfreeze
 
 `fsfreeze` — suspend access to a filesystem.
 Faithful port of util-linux `sys-utils/fsfreeze.c` (v2.41.3).
