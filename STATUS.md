@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-fsfreeze
+# STATUS — SigmaOS-SigmaOS-fsfreeze
 
 - **State**: implemented, oracle-verified (util-linux 2.41.3).
 - **Differential**: byte-identical stdout+stderr+rc across the full

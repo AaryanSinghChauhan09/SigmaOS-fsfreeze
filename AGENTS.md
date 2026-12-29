@@ -1,4 +1,4 @@
-# AGENTS.md — fsfreeze
+# AGENTS.md — SigmaOS-fsfreeze
 
 ## Build & Test
 
