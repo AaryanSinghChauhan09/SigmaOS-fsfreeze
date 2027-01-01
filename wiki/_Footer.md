@@ -1,0 +1,1 @@
+**SigmaOS-fsfreeze** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-fsfreeze) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-fsfreeze/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
