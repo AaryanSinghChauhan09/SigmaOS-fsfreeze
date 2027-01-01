@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: fsfreeze(8)-compatible suspend/resume filesystem access (util-linux port)
- fsfreeze(8)-compatible suspend/resume filesystem access (util-linux port)
+ SigmaOS component: fsfreeze(8)-compatible suspend/resume filesystem access (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
