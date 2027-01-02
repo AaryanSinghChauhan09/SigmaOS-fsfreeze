@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-fsfreeze"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_fsfreeze" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-fsfreeze" \
         "${STAGE}/usr/bin/sigmaos-fsfreeze"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-fsfreeze/copyright"
