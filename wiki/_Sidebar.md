@@ -1,6 +1,7 @@
 ## SigmaOS-fsfreeze
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-fsfreeze — Development Plan
 - [fsfreeze_Wiki](fsfreeze_Wiki.md) — SigmaOS-fsfreeze Component Wiki
 
 ## Fleet
